@@ -1439,7 +1439,7 @@ wheels = [
 
 [[package]]
 name = "tesla-fleet-api"
-version = "1.18.1"
+version = "1.25.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
@@ -1451,22 +1451,22 @@ dependencies = [
     { name = "protobuf" },
     { name = "tesla-protocol" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b8/a0/ef3384e0c4f7e543fc4f6ed0ae9627be8ebe09d91978e83b558ce65ffffb/tesla_fleet_api-1.18.1.tar.gz", hash = "sha256:a8d06c79ef1ab677d2e742be1d11b21d4754cfcf13689ba93ebd9e71c851d1b9", size = 273849, upload-time = "2026-10-20T05:46:47.697Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/2d/f7412a50262dee5815022d9694dda6f07bd8b405a1275fc65ff2d549bc8d/tesla_fleet_api-1.25.0.tar.gz", hash = "sha256:be58c94fd4eec411f79a0e623ebdb46b99051a3e351f83dc170769fe72277f4f", size = 355460, upload-time = "2026-11-28T22:13:59.951Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1a/af/65816b072add1242656ba3ae2b9213071456f62b2c4d883f3fa118e40aff/tesla_fleet_api-1.18.1-py3-none-any.whl", hash = "sha256:f6ff109aa50b8e3853920096d0d8c6b671d8178211428366f40fcfc91cdfe9f6", size = 156994, upload-time = "2026-10-20T05:46:45.921Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/0a/1ab4a7fcebd1bcd664bf132eeec947aeffc8025b17209e9ab3836cbed5ca/tesla_fleet_api-1.25.0-py3-none-any.whl", hash = "sha256:db12fd262009be38dfd6d4b5f731acf61f44b3eca81713244ce15436ea6b9d0a", size = 225768, upload-time = "2026-11-28T22:13:58.204Z" },
 ]
 
 [[package]]
 name = "tesla-protocol"
-version = "4.0.0"
+version = "6.3.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "googleapis-common-protos" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bb/20/8d920b7ec6f36ba0bbb44b50b26099ea4713980d4b9404608b86f67f4263/tesla_protocol-4.0.0.tar.gz", hash = "sha256:4a76f19b89889d0536246126e3d8357501f81932a9685c28176db4e3da9c34a5", size = 236645, upload-time = "2026-10-10T01:52:08.862Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9d/5c/41f6c656e083ced83c07ea04c32bd47758898c7c308d09302b37475f03bd/tesla_protocol-6.3.2.tar.gz", hash = "sha256:ba388f5f94ee3ad32e69f294203db467d0255f8b90d8cf2abbca63e39a3e0611", size = 302708, upload-time = "2026-11-28T12:41:19.074Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f4/80/12baaa0fd15412d3bd3a650b8b990027ee61e2fa8106f4aa038bc526282c/tesla_protocol-4.0.0-py3-none-any.whl", hash = "sha256:b8abb8107e62e36f75e36c844961f79455f054dad4d6dfbbc1d1cf7ff5046da6", size = 284963, upload-time = "2026-10-10T01:52:06.843Z" },
+    { url = "https://files.pythonhosted.org/packages/24/69/75dbf8ed604fc89ff4a9ff283e3565c1a2a7cdd0eef2fdf106b132575daf/tesla_protocol-6.3.2-py3-none-any.whl", hash = "sha256:10e3ca0a9d6e8522393ca2f66a58fdf00c77b0b41bb95295b0d8d519978c416f", size = 358903, upload-time = "2026-11-28T12:41:17.455Z" },
 ]
 
 [[package]]
